@@ -1,48 +1,42 @@
-TYPEFLOW - JAVA TYPING SPEED TEST
-=================================
+# TypeFlow - Java Typing Speed Test
 
-Project Concept
----------------
-A desktop typing speed test application developed using Java Swing.
+TypeFlow is a Java desktop application designed to measure typing speed, accuracy, and errors through timed typing tests.
 
-Main Features
--------------
-- Easy, Medium and Hard difficulty levels
+## Features
+
+- Easy, Medium, and Hard difficulty levels
 - Random typing text
 - Countdown timer
 - Live WPM calculation
-- Live typing accuracy
-- Error count
-- Reset test
-- Finish test manually
-- Recent result history
-- Responsive desktop-style dark interface
+- Live accuracy percentage
+- Error counting
+- Reset test option
+- Manual Finish Test option
+- Recent test result history
+- User-friendly dark desktop interface
 
-Technology
-----------
+## Technologies Used
+
 - Java
 - Java Swing
 - Java AWT
 - Event Handling
 - Timer
-- Basic String Processing
+- String Processing
 
-How to Run
-----------
-Option 1 - VS Code / Terminal
+## Purpose
 
-1. Open the "src" folder.
-2. Compile:
-   javac TypingSpeedTestApp.java
-3. Run:
-   java TypingSpeedTestApp
+Many users want to improve their typing speed and accuracy but may not have a simple tool to measure their performance.
 
-Option 2 - IDE
---------------
-Open TypingSpeedTestApp.java using IntelliJ IDEA, NetBeans, Eclipse,
-or VS Code with the Extension Pack for Java and run the main method.
+TypeFlow provides a simple desktop-based solution to test typing speed, accuracy, and errors in real time.
 
-Portfolio Short Description
----------------------------
-A Java desktop application that measures typing speed, accuracy and errors
-through timed typing tests with multiple difficulty levels and live performance statistics.
+## How to Run
+
+### Using Terminal
+
+1. Open the project folder.
+2. Navigate to the `src` folder.
+3. Compile the Java file:
+
+```bash
+javac TypingSpeedTestApp.java
